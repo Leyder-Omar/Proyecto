@@ -1,0 +1,17 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.diseño {
+    width: 20px;
+    height: 20px;
+    border-radius: 50px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.container img {
+    max-width: 150px;
+}

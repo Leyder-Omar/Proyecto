@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: black;
+        }
+        .container {
+            background-color: rgb(255, 255, 255);
+            width: 150px;
+            height: 230px;
+            margin: 20px 0px 0 200px;
+            padding: 2px;
+        }
+        img {
+            width: 10px;
+            height: 10px;
+            margin: 0 0 0 5px;
+        }
+        .cabezera {
+            display: flex;
+            width: 100%;
+            height: 10px;
+            background-color: rgb(255, 255, 255);
+        }
+        .cabezera .diseño1 {
+            text-align: left;
+            font-size:6px;
+            margin: 2px 0 0 6px;
+        }
+        .cabezera .diseño2 {
+            font-size: 10px;
+            margin: -5px 0 0 55px;
+        }
+        .cabezera .diseño3 {
+            font-size: 10px;
+            margin: -1px 0 0 10px;
+        }
+        .cabezera .diseño4 {
+            font-size: 13px;
+            margin: -2px 0 0 10px;
+        }
+        .diseño5 {
+            font-size: 10px;
+            margin: 0 0 0 5px;
+        }
+        .diseño6 {
+            font-size: 9px;
+            margin: 2px 0 0 5px;
+        }
+        .diseño7 {
+            font-size: 8px;
+            margin: 2px 0 0 83px;
+        }
+        .subcabezera {
+            display: flex;
+        }
+        .resultado {
+            width: 100%;
+            height: 50px;
+            background-color: rgb(247, 243, 243);
+        }
+        .res {
+            width: 130px;
+            height: 27px;
+            margin: 1px 0 0 6px;
+            color: rgb(0, 0, 0);
+            border: none;
+            text-align: right;
+            background: rgb(255, 255, 255);
+        }
+        .container .caja-botones {
+            display: flex;
+            flex-direction: column;
+            width: 150px;
+            height: 170px;
+            margin: 0 0 0 0;
+            background-color: rgb(255, 255, 255);
+        }
+        .deco {
+            padding: 0px;
+            width: 44px;
+            height: 24px;
+            font-size: 7px;
+            margin: 0 0px 0 1px;
+            border:rgb(219, 206, 206);
+        }
+        .deco1 {
+            width: 24px;
+            height: 17px;
+            font-size: 5px;
+            margin: 0 0 0 1px;
+            border:rgb(219, 206, 206);
+        }
+        .igual {
+            width: 24px;
+            height: 17px;
+            font-size: 5px;
+            margin: 0 0 0 1px;
+            border:rgb(219, 206, 206);
+            background-color: aqua;
+        }
+        .fila1 {
+            width: 100%;
+            height: 17px;
+            display: flex;
+            margin: 0 0 0 0;
+        }
+        .fila2 {
+            width: 100%;
+            height: 24px;
+            display: flex;
+            margin: 1px 0 0 0;
+        }
+    </style>
+    <script>
+        function agregar(valor){
+            let display = document.querySelector('#display');
+            display.value += valor;
+        }
+        function calcular(){
+            let display = document.querySelector('#display');
+            try {
+                let resultado = eval(display.value);
+                display.value = resultado
+            } catch {
+                display.value = "Error";
+            }
+        }
+        function limpiar(){
+            document.querySelector('#display').value = "";
+        }
+        function retroceso(){
+            let display = document.querySelector('#display');
+            display.value = display.value.slice(0, -1);
+        }
+        function raiz(){
+            let display = document.querySelector('#display');
+            let valor = parseFloat(display.value);
+            if(!isNaN(valor)){
+                display.value = Math.sqrt(valor);
+            }
+        }
+        function cuadrado(){
+            let display = document.querySelector('#display');
+            let valor = parseFloat(display.value);
+            if(!isNaN(valor)){
+                display.value = valor * valor;
+            }
+        }
+        function inverso(){
+            let display = document.querySelector('#display');
+            let valor = parseFloat(display.value);
+            if(!isNaN(valor) && valor !== 0){
+                display.value = 1/valor;
+            }
+        }
+        function cambiarSigno(){
+            let display = document.querySelector('#display');
+            let valor = parseFloat(display.value);
+            if(!isNaN(valor)){
+                display.value = valor * -1;
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="cabezera">
+            <img src="/IMG/logo_calcu.png">
+            <p class="diseño1">Calculadora</p>
+            <p class="diseño2">_</p>
+            <p class="diseño3">□</p>
+            <p class="diseño4">×</p>
+        </div>
+        <div class="resultado">
+            <div class="subcabezera">
+                <p class="diseño5">☰</p>
+                <p class="diseño6">Estandar</p>
+                <p class="diseño7">⏱️</p>
+            </div>
+            <div class="respuesta">
+                <input type="text" id="display" class="res" readonly>
+            </div>
+        </div>
+        <div class="caja-botones">
+            <div class="fila1">
+                <button class="deco1">MC</button>
+                <button class="deco1">MR</button>
+                <button class="deco1">M+</button>
+                <button class="deco1">M-</button>
+                <button class="deco1">MS</button>
+                <button class="deco1">Mv</button>
+            </div>
+            <div class="fila2">
+                <button class="deco" onclick="agregar('%')">%</button>
+                <button class="deco" onclick="limpiar()">CE</button>
+                <button class="deco" onclick="limpiar()">C</button>
+                <button class="deco" onclick="retroceso()">⌫</button>
+            </div>
+            <div class="fila2">
+                <button class="deco" onclick="inverso()">1/x</button>
+                <button class="deco" onclick="cuadrado()">x²</button>
+                <button class="deco" onclick="raiz()">√</button>
+                <button class="deco" onclick="agregar('/')">÷</button>
+            </div>
+            <div class="fila2">
+                <button class="deco" onclick="agregar('7')">7</button>
+                <button class="deco" onclick="agregar('8')">8</button>
+                <button class="deco" onclick="agregar('9')">9</button>
+                <button class="deco" onclick="agregar('*')">×</button>
+            </div>
+            <div class="fila2">
+                <button class="deco" onclick="agregar('4')">4</button>
+                <button class="deco" onclick="agregar('5')">5</button>
+                <button class="deco" onclick="agregar('6')">6</button>
+                <button class="deco" onclick="agregar('-')">-</button>
+            </div>
+            <div class="fila2">
+                <button class="deco" onclick="agregar('1')">1</button>
+                <button class="deco" onclick="agregar('2')">2</button>
+                <button class="deco" onclick="agregar('3')">3</button>
+                <button class="deco" onclick="agregar('+')">+</button>
+            </div>
+            <div class="fila2">
+                <button class="deco" onclick="cambiarSigno()">+/-</button>
+                <button class="deco" onclick="agregar('0')">0</button>
+                <button class="deco" onclick="agregar('.')">.</button>
+                <button class="deco" onclick="calcular()" style="background-color:aqua;">=</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

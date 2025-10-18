@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .marco-pantalla {
+            background-color: black;
+            height: 150px;
+            width: 250px;
+            margin: 20px 0 0 120px;
+            border-radius: 5px;
+            padding: 5px;
+        }
+        .marco-pantalla .pantalla {
+            background-color: aliceblue;
+            width: 240px;
+            height: 140px;
+            padding: 5px;
+        }
+        .soporte {
+            background-color: black;
+            width: 15px;
+            height: 20px;
+            margin: 0 0 0 245px;
+        }
+        .contenedor {
+            margin: -20px 0 0 0;
+            perspective: 300px;
+        }
+        .teclado {
+            padding: 4px;
+            background-color: black;
+            width: 280px;
+            height: 100px;
+            margin: 0 0 0 100px;
+            border-radius: 4px;
+            transform: rotateX(45deg);
+        }
+        .fila1 {
+            display: flex;
+            border-radius: 4px;
+            margin: 0px 0 0 0;
+        }
+        .columna {
+            display: flex;
+            margin: 0px 0 0 0;
+            flex-direction: column;
+        }
+        .diseño {
+            padding: 0px;
+            width: 27px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño1 {
+            padding: 0px;
+            width: 20px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño2 {
+            padding: 0px;
+            width: 35px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño3 {
+            padding: 0px;
+            width: 25px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño4 {
+            padding: 0px;
+            width: 28px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño5 {
+            padding: 0px;
+            width: 38px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño6 {
+            padding: 0px;
+            width: 33px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño7 {
+            padding: 0px;
+            width: 43px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño8 {
+            padding: 0px;
+            width: 24px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño9 {
+            padding: 0px;
+            width: 100px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño10 {
+            padding: 0px;
+            width: 26px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño11 {
+            padding: 0px;
+            width: 15px;
+            height: 14px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .diseño12 {
+            padding: 0px;
+            width: 15px;
+            height: 7px;
+            font-size: 5px;
+            margin: 0 1px 0 0;
+        }
+        .fila2 {
+            display: flex;
+            margin: 2px 0 0 0;
+        }
+        .fila3 {
+            display: flex;
+            margin: 2px 0 0 0;
+        }
+        .fila4 {
+            display: flex;
+            margin: 2px 0 0 0;
+        }
+        .fila5 {
+            display: flex;
+            margin: 2px 0 0 0;
+        }
+        .fila6 {
+            display: flex;
+            margin: 2px 0 0 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="marco-pantalla">
+        <div class="pantalla">
+
+        </div>
+    </div>
+    <div class="soporte"></div>
+    <div class="contenedor">
+    <div class="teclado">
+        <div class="fila1">
+            <button class="diseño">Esc</button>
+            <button class="diseño">F1</button>
+            <button class="diseño">F2</button>
+            <button class="diseño">F3</button>
+            <button class="diseño">F4</button>
+            <button class="diseño">F5</button>
+            <button class="diseño">F6</button>
+            <button class="diseño">F7</button>
+            <button class="diseño">F8</button>
+            <button class="diseño">F9</button>
+            <button class="diseño">F10</button>
+            <button class="diseño">F11</button>
+            <button class="diseño">F12</button>
+        </div>
+        <div class="fila2">
+            <button class="diseño1">|</button>
+            <button class="diseño1">1</button>
+            <button class="diseño1">2</button>
+            <button class="diseño1">3</button>
+            <button class="diseño1">4</button>
+            <button class="diseño1">5</button>
+            <button class="diseño1">6</button>
+            <button class="diseño1">7</button>
+            <button class="diseño1">8</button>
+            <button class="diseño1">9</button>
+            <button class="diseño1">0</button>
+            <button class="diseño1">'</button>
+            <button class="diseño1">¿</button>
+            <button class="diseño2">Retoceso</button>
+        </div>
+        <div class="fila3">
+            <button class="diseño3">  </button>
+            <button class="diseño1">Q</button>
+            <button class="diseño1">W</button>
+            <button class="diseño1">E</button>
+            <button class="diseño1">R</button>
+            <button class="diseño1">T</button>
+            <button class="diseño1">Y</button>
+            <button class="diseño1">U</button>
+            <button class="diseño1">I</button>
+            <button class="diseño1">O</button>
+            <button class="diseño1">P</button>
+            <button class="diseño1">´</button>
+            <button class="diseño1">+</button>
+            <button class="diseño3">}</button>
+        </div>
+        <div class="fila4">
+            <button class="diseño4">Mayus</button>
+            <button class="diseño1">A</button>
+            <button class="diseño1">S</button>
+            <button class="diseño1">D</button>
+            <button class="diseño1">F</button>
+            <button class="diseño1">G</button>
+            <button class="diseño1">H</button>
+            <button class="diseño1">J</button>
+            <button class="diseño1">K</button>
+            <button class="diseño1">L</button>
+            <button class="diseño1">Ñ</button>
+            <button class="diseño1">{</button>
+            <button class="diseño5">    </button>
+        </div>
+        <div class="fila5">
+            <button class="diseño6">    </button>
+            <button class="diseño1">Z</button>
+            <button class="diseño1">X</button>
+            <button class="diseño1">C</button>
+            <button class="diseño1">V</button>
+            <button class="diseño1">B</button>
+            <button class="diseño1">N</button>
+            <button class="diseño1">M</button>
+            <button class="diseño1">,</button>
+            <button class="diseño1">.</button>
+            <button class="diseño1">-</button>
+            <button class="diseño7">    </button>
+        </div>
+        <div class="fila6">
+            <button class="diseño1">crtl</button>
+            <button class="diseño1">fn</button>
+            <button class="diseño1">  </button>
+            <button class="diseño8">alt</button>
+            <button class="diseño9">space</button>
+            <button class="diseño10">alt gr</button>
+            <button class="diseño1"><</button>
+            <button class="diseño11"> </button>
+            <div class="columna">
+                <button class="diseño12"> </button>
+                <button class="diseño12"> </button>
+            </div>
+            <button class="diseño11"> </button>
+        </div>
+    </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            display: 1px;
+            border: 1px solid rgb(0, 255, 21);
+            /* pone un solido en el titulo puesto, donde el px logra el grosr del solido y el rgb se modifica para dar al color que quieres */
+            text-align: center;
+            /* centra el texto en el medio ya personalizado */
+            text-decoration: underline;  
+            /* pone como subrayado al titulo puesto */
+        }
+        img{
+            padding: 10px;
+            /* es el espacio que deja de margen em los cuatro lados */
+            border: 1px solid red;
+            /* crea un marco a la imagem y le da un grosor y color */
+            float: left;
+            /* hace que la imagen se sobreponga en el texto en el lado izquierdo */
+            margin: 0 10px 10px 0;
+            /* margen de afuera: arriba, derecha, abajo,izquierda */
+        }
+        .caja{
+            border: 2px solid skyblue;
+            /* tamaño del borde puesto al texto y color decidido */
+            width: 30%;
+            /* porcentaje de cuanto ocupara para el lado derecho */
+            float: left;
+            /* para posicionarlo en el lado izquierdo y con el whidth haga el porcentaje que ocupara */
+        }
+        /* creacion de otra columa de caja */
+        .col2{
+            box-shadow: 5px 5px 5px red;
+            /* le da un efecto de sombra: se va a la derecha,se va abajo, distorcion de el efecto(desenfoque) */
+        }
+        .caja3{
+            border: 2px solid rgb(128, 128, 128);
+            /* tamaño del borde puesto en el texto y el color desidido por ti mismo con rgb */
+            width: 30%;
+            /* el tamaño que ocupara para el lado derecho */
+            float: right;
+            /* hace que la caja se vaya al lado derecho y con wl whidth hace que controle el tamaño que ocupara en el lado derecho */
+        }
+        .cara{
+            background: yellow;
+            /* color que tendra de fondo toda la figura */
+            border-radius: 100%;
+            /* para dar el efecto de redondeo, como esta al 100% da la forma de un circulo */
+            width: 200px;
+            /* hace que se estire para el lado derecho */
+            height: 200px;
+            /* hace que se estire para abajo */
+            position: relative;
+            /* hace que se sobreponga sobre todo sin distorsionar los textos */
+        }
+        .cara .ojo1{
+            width: 10px;
+            /* el tamaño que se estirara para el lado derecho */
+            height: 10px;
+            /* hace que se estire para abajo */
+            background-color: black;
+            /* coloca el color qque tendra el objeto */
+            border-radius: 100%;
+            /* para dar el efecto del circulo */
+            position: absolute;
+            /* se sobrepone encima de la cara y no distorsiona a la vez */
+            top:55px;
+            /* el tamaño para abajo de donde se posicionara  */
+            left: 50px;
+            /* el tamaño para la derecha de donde se posicionara  */
+        }
+        .cara .ojo2{
+            width: 10px;
+            /* da el tamaño que tendra el objeto para la derecha */
+            height: 10px;
+            /* da el tamaño que tendra el objeto para abajo */
+            background-color: black;
+            /* coloca el color que tendra el objeto */
+            border-radius: 100%;
+            /* da la forma del circulo dependiendo del porcentaje dado */
+            position: absolute;
+            /* para que se sobreponga encima de todo sin distorcionar nada */
+            top:55px;
+            /* el tamaño de la distancia para abajo */
+            left: 140px;
+            /* la distancia que tendra para el lado derecho */
+        } 
+        .cara .voca{
+            width: 109px;
+            /* el tamaño que se estirara para la derecha */
+            height: 10px;
+            /* el tamaño que se estirara para abajo */
+            background-color: black;
+            /* color que tendra la figura */
+            position: absolute;
+            /* para que se sobreponga sobre la figura sin distorsionar */
+            top:130px;
+            /* la posicion que tendra para abajo */
+            left: 50px;
+            /* la posicion que se pondra para el lado derecho */
+        }
+    </style>
+</head>
+<body>
+    <h1>paisaje</h1>
+    <img src="images (1).jpg">
+    <P>Hace mucho tiempo, cuando los cóndores aún conversaban con las estrellas y los ríos llevaban mensajes de los dioses, un joven llamado Amaru vivía en lo alto de las montañas del Cusco. Amaru era curioso, siempre preguntaba por qué las nubes abrazaban las cumbres y por qué el sol parecía detenerse sobre una ciudad escondida entre los picos verdes.
+
+    Una noche, mientras soñaba, el Apus —los espíritus de las montañas— le hablaron:
+    —“Debes proteger el lugar donde el sol y la luna se encuentran. Allí nacerá la sabiduría de tu pueblo.”
+
+    Guiado por los cóndores, Amaru llegó hasta una ciudad de piedra que parecía crecer del mismo corazón de la montaña. Allí encontró templos que se alineaban con el solsticio, terrazas que alimentaban la tierra y una calma que parecía eterna. Era Machu Picchu, la ciudad sagrada.
+    </P>    
+    <div class="caja col1">Pero no todo estaba en paz. Una sombra oscura, hecha de viento frío y desconfianza, quería borrar la memoria de aquel sitio. Amaru, recordando las palabras de los Apus, se enfrentó a la sombra. Con la ayuda del río Vilcanota y la fuerza de los cóndores, logró sellarla en las profundidades de la montaña.</div>
+    <div class="caja col2">Pero no todo estaba en paz. Una sombra oscura, hecha de viento frío y desconfianza, quería borrar la memoria de aquel sitio. Amaru, recordando las palabras de los Apus, se enfrentó a la sombra. Con la ayuda del río Vilcanota y la fuerza de los cóndores, logró sellarla en las profundidades de la montaña.</div>
+    <div class="caja3">1Pero no todo estaba en paz. Una sombra oscura, hecha de viento frío y desconfianza, quería borrar la memoria de aquel sitio. Amaru, recordando las palabras de los Apus, se enfrentó a la sombra. Con la ayuda del río Vilcanota y la fuerza de los cóndores, logró sellarla en las profundidades de la montaña.</div>
+    <div class="cara">
+        <div class="ojo1"></div>
+        <div class="ojo2"></div>
+        <div class="voca"></div>
+    </div>
+</body>
+</html>
